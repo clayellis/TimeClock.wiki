@@ -4,9 +4,9 @@
 The TimeClock is simple way to keep track of the hours logged by you or your teammates or your employees, etc. Gone are the days of [mis-punch](https://www.youtube.com/watch?v=mBlb01h4K2o).  
 
 ## Features
-<> Quickly add a new user with just a name and a 4-digit PIN
-<> Clock in/out with just your PIN
-<> View a report with a complete log of all your time
+<> Quickly add a new user with just a name and a 4-digit PIN  
+<> Clock in/out with just your PIN  
+<> View a report with a complete log of all your time  
 
 ## Database Schema
 
