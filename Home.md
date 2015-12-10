@@ -11,5 +11,5 @@ The TimeClock is simple way to keep track of the hours logged by you or your tea
 ## Database Schema
 
 ## Future Work
--Scale it to an enterprise level with employers and employees.  
--Allow users to edit log entries.  
+- Scale it to an enterprise level with employers and employees  
+- Allow users to edit log entries  
