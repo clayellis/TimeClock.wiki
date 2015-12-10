@@ -13,4 +13,3 @@ The TimeClock is simple way to keep track of the hours logged by you or your tea
 ## Future Work
 -Scale it to an enterprise level with employers and employees  
 -Allow users to edit time  
--
