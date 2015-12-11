@@ -1,5 +1,5 @@
 #TimeTracker Wiki 
-## [See our GitHub Page](http://clayellis.github.io/TimeClock)
+### [See our Project Website!](http://clayellis.github.io/TimeClock)
 
 
 ## Description of our project  
