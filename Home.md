@@ -1,8 +1,9 @@
 # Welcome to the TimeTracker wiki!
 
 ## Description of our project
-Ever struggle with keeping track of how long you've been working on a project? Does your work have an outdated, and poorly designed time clock system?
-The TimeTracker is simple way to keep track of the hours logged by you or your teammates or your employees, etc. 
+Ever struggle with keeping track of how long you've been working on a project?  
+Does your work have an outdated, and poorly designed time clock system?  
+The TimeTracker is simple way to keep track of the hours logged by you or your teammates or your employees, etc.  
 Gone are the days of [mis-punch](https://www.youtube.com/watch?v=mBlb01h4K2o).  
 
 ## Features
