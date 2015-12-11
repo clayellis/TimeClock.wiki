@@ -9,7 +9,7 @@ TimeTracker is a web app that allows users to keep a log of the hours they have 
 
 TimeTracker will do away with these [archaic problems](https://www.youtube.com/watch?v=mBlb01h4K2o).
 
-## [Features](https://github.com/clayellis/TimeClock/wiki/App-Process)
+## Features
 - Quickly add a new user with just a name and a 4-digit PIN  
 - Clock in/out with just your PIN  
 - View a report with a complete log of all your time  
