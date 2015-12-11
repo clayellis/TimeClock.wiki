@@ -1,4 +1,5 @@
 #TimeTracker Wiki 
+## [See our GitHub Page](http://clayellis.github.io/TimeClock)
 ![My Unicorn](https://github.com/clayellis/TimeClock/blob/master/resources/clocked_in.png)
 
 ## Description of our project  
