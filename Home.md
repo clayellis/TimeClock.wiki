@@ -18,11 +18,11 @@ TimeTracker will do away with these [archaic problems](https://www.youtube.com/w
 
 ## Database Schema
 **USER**  
- -Name: User's name  
- -PIN: User's 4-digit PIN used to securely clock-in/out  
- -startDate: Date User joined TimeTracker  
- -lastClockIn: Time of User's most recent clock-in  
- -totalTime: Count of User's total time worked  
+ -_name_: User's name  
+ -_pin_: User's 4-digit PIN used to securely clock-in/out  
+ -_startDate_: Date User joined TimeTracker  
+ -_lastClockIn_: Time of User's most recent clock-in  
+ -_totalTime_: Count of User's total time worked  
 
 ## Future Work
 - Scale it to an enterprise level with employers and employees  
