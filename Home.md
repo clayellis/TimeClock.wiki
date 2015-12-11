@@ -1,10 +1,10 @@
 # Welcome to the TimeTracker wiki!
 
 ## Description of our project  
-The TimeTracker is simple way to keep track of the hours logged by you or your teammates or your employees, etc.  
+TimeTracker is a web app that allows users to keep a log of the hours they have spent working.
 Ever struggle with keeping track of how long you've been working on a project?  
-Does your work have an outdated, and poorly designed time clock system?  
-Gone are the days of [mis-punch](https://www.youtube.com/watch?v=mBlb01h4K2o).  
+Does your work use an outdated and poorly designed time clock system?  
+TimeTracker will do away with these [archaic problems](https://www.youtube.com/watch?v=mBlb01h4K2o).
 
 ## Features
 - Quickly add a new user with just a name and a 4-digit PIN  
