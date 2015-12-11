@@ -1,4 +1,5 @@
-#TimeTracker Wiki ![My Unicorn](https://github.com/clayellis/TimeClock/blob/master/resources/clocked_in.png)
+#TimeTracker Wiki 
+![My Unicorn](https://github.com/clayellis/TimeClock/blob/master/resources/clocked_in.png)
 
 ## Description of our project  
 TimeTracker is a web app that allows users to keep a log of the hours they have spent working.  
@@ -15,6 +16,10 @@ TimeTracker will do away with these [archaic problems](https://www.youtube.com/w
 - View a report with a complete log of all your time  
 
 ## Database Schema
+**USER**
+> -Name
+> -PIN
+> -
 
 ## Future Work
 - Scale it to an enterprise level with employers and employees  
