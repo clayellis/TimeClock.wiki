@@ -17,12 +17,12 @@ TimeTracker will do away with these [archaic problems](https://www.youtube.com/w
 - View a report with a complete log of all your time  
 
 ## Database Schema
-**USER**
- -Name: User's name
- -PIN: User's 4-digit PIN used to securely clock-in/out
- -startDate: Date User joined TimeTracker
- -lastClockIn: Time of User's most recent clock-in
- -totalTime: Count of User's total time worked
+**USER**  
+ -Name: User's name  
+ -PIN: User's 4-digit PIN used to securely clock-in/out  
+ -startDate: Date User joined TimeTracker  
+ -lastClockIn: Time of User's most recent clock-in  
+ -totalTime: Count of User's total time worked  
 
 ## Future Work
 - Scale it to an enterprise level with employers and employees  
