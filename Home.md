@@ -6,7 +6,7 @@ Ever struggle with keeping track of how long you've been working on a project?
 Does your work use an outdated and poorly designed time clock system?  
 TimeTracker will do away with these [archaic problems](https://www.youtube.com/watch?v=mBlb01h4K2o).
 
-## Features
+## [Features](https://www.youtube.com/watch?v=mBlb01h4K2o)
 - Quickly add a new user with just a name and a 4-digit PIN  
 - Clock in/out with just your PIN  
 - View a report with a complete log of all your time  
