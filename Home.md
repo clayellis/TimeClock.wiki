@@ -27,6 +27,7 @@ TimeTracker will do away with these [archaic problems](https://www.youtube.com/w
 ## Future Work
 - Scale it to an enterprise level with employers and employees  
 - Allow users to edit log entries  
+- Implement analytics to allow users to see their activity and that of others
 
 ### Developers
 - [Clay Ellis](https://github.com/clayellis)
