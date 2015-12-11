@@ -1,4 +1,4 @@
-# Welcome to the TimeTracker wiki!
+#TimeTracker Wiki
 
 ## Description of our project  
 TimeTracker is a web app that allows users to keep a log of the hours they have spent working.  
