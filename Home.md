@@ -18,9 +18,7 @@ TimeTracker will do away with these [archaic problems](https://www.youtube.com/w
 
 ## Database Schema
 **USER**
-> -Name
-> -PIN
-> -
+
 
 ## Future Work
 - Scale it to an enterprise level with employers and employees  
